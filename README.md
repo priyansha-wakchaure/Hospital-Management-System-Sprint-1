@@ -30,15 +30,19 @@ DuplicatePatientException
 InvalidAgeException
 InvalidFeeException
 
+
 How to Run
 Clone or download this repository.
 Open the project in Eclipse, IntelliJ IDEA, or VS Code.
 Run HospitalManagementSystem.java.
 Follow the instructions displayed in the console.
+
+
 📂 Project Structure
 text
 Hospital-Management-System/
 └── HospitalManagementSystem.java
 
+ 
  Author
 Priyansha Wakchaure
